@@ -1,0 +1,7 @@
+# Wait 60 seconds before connecting using these details, or login to https://console.neo4j.io to validate the Aura Instance is available
+NEO4J_URI=neo4j+s://32881837.databases.neo4j.io
+NEO4J_USERNAME=32881837
+NEO4J_PASSWORD=LFIs6TWDGBLJRUn4Zl2lj9ExFyaTGwML4S6_7avv-cw
+NEO4J_DATABASE=32881837
+AURA_INSTANCEID=32881837
+AURA_INSTANCENAME=Instance01
